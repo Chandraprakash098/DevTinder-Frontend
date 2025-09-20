@@ -16,8 +16,8 @@ const Feed = () => {
       setUsers(res.data.users || []);
       setLoading(false);
     } catch (error) {
-      console.error(err);
-      setError(err.response?.data?.message || "Failed to load feed");
+      console.error(error);
+      setError(error.response?.data?.message || "Failed to load feed");
       setLoading(false);
     }
   };
